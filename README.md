@@ -13,3 +13,5 @@ A simple recreation of Paint Tool Sai with:
 11. Undo/redo
 12. save and export
 13. Scroll to change sizing of brush
+    <img width="898" height="482" alt="image" src="https://github.com/user-attachments/assets/82d2011a-d51f-4016-988a-e0e17467d762" />
+
